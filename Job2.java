@@ -4,6 +4,7 @@ import org.springframework.stereotype.Component;
 
 // Updated - v6.5.1
 @Component
+// Updated - v3.6.8
 public class Job2 {
     public void execute() {
         System.out.println("Job 2 executed");
