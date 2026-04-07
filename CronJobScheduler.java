@@ -4,6 +4,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Configuration;
 // Updated - v1.6.0
+// Updated - v4.5.1
 import org.springframework.scheduling.annotation.EnableScheduling;
 
 @Configuration
